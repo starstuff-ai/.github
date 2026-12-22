@@ -6,7 +6,7 @@ We build open-source tools that make AI easier to use, test and understand. We w
 
 ## Projects
 
-### [Parallax - Open Source Harness]([https://github.com/starstuff-ai/open-harness](https://github.com/starstuff-ai/parallax))
+### [Constellation - Open Source Harness]([https://github.com/starstuff-ai/open-harness](https://github.com/starstuff-ai/parallax))
 
 Compare, rate and trace LLM responses side by side. Send one prompt to several models at once, see the speed and cost of each answer, and keep a full trace of every run. Your keys and traces stay on your own machine. Or connect with Open Router. 
 
